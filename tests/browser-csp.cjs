@@ -110,6 +110,9 @@ async function main() {
     check(home.bag.requests.some(function (u) { return u.indexOf('https://nova-proxy.myagentllc2026.workers.dev/visits') !== -1; }), 'visit counter request did not go out');
     check(cspHits(home.bag).length === 0, 'CSP errors on home load:\n' + cspHits(home.bag).join('\n'));
 
+    var autoOpen = await home.page.$('#nova-panel.open');
+    check(!autoOpen, 'chat opened by itself');
+    await home.page.click('#nova-fab');
     await home.page.waitForSelector('#nova-panel.open');
     try {
       await home.page.waitForFunction(function () {
@@ -146,6 +149,7 @@ async function main() {
       } else req.continue();
     });
     await xssPage.goto(base + '/', { waitUntil: 'domcontentloaded', timeout: 20000 });
+    await xssPage.click('#nova-fab');
     await xssPage.waitForSelector('#nova-panel.open');
     await xssPage.type('#nova-text', 'tell me something unusual about turtles');
     await xssPage.click('#nova-send');
@@ -207,6 +211,7 @@ async function main() {
       else req.continue();
     });
     await fb.goto(base + '/', { waitUntil: 'domcontentloaded', timeout: 20000 });
+    await fb.click('#nova-fab');
     await fb.waitForSelector('#nova-panel.open');
     await fb.type('#nova-text', 'how much does the build sprint cost');
     await fb.click('#nova-send');

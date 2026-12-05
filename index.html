@@ -705,18 +705,16 @@ document.getElementById('contact-copy').addEventListener('click',function(){
       msgs.scrollTop=msgs.scrollHeight;
     });
   }
-  function toggle(auto){
+  function toggle(){
     opened=!opened;panel.classList.toggle('open',opened);
     fab.querySelector('.ping').style.display='none';
     if(opened&&!msgs.children.length){
       setTimeout(function(){botSay("Hey, I'm <b>Nova</b>. There is a free business review. Each helper is a Build Sprint at <b>$497</b> per helper.");},350);
     }
-    if(opened&&auto!==true)setTimeout(function(){input.focus();},350);
+    if(opened)setTimeout(function(){input.focus();},350);
   }
   fab.addEventListener('click',function(){toggle();});
   closeBtn.addEventListener('click',function(){toggle();});
-  /* Auto-open greets every visitor. No input focus, so mobile keyboards don't pop uninvited. */
-  setTimeout(function(){if(!opened)toggle(true);},500);
   sendBtn.addEventListener('click',function(){userSay(input.value);});
   input.addEventListener('keydown',function(e){if(e.key==='Enter')userSay(input.value);});
   spkBtn.addEventListener('click',function(){
