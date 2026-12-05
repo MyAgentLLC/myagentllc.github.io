@@ -169,6 +169,22 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);-w
 .nav-links{margin-left:auto;display:flex;gap:26px;align-items:center}
 .nav-links a{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500;transition:color .2s}
 .nav-links a:hover{color:var(--text)}
+.nav-phone{margin-left:auto;color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500;white-space:nowrap;transition:color .2s}
+.nav-phone:hover{color:var(--text)}
+.nav-phone + .nav-links{margin-left:0}
+@media(max-width:1099px){
+  .nav-in{position:relative;padding-bottom:34px}
+  .nav-phone{position:absolute;right:24px;bottom:8px;margin-left:0;width:auto}
+  .nav-phone + .nav-links{margin-left:auto}
+}
+@media(max-width:760px){
+  .nav-in{flex-wrap:wrap;row-gap:6px;padding-bottom:14px}
+  .nav-phone{position:static;order:3;flex:1 0 100%;margin-left:0;text-align:right}
+  .nav-phone + .nav-links{margin-left:auto}
+}
+@media(max-width:340px){
+  .nav-in{padding-left:12px;padding-right:12px;gap:8px}
+}
 .btn{display:inline-block;background:var(--grad);color:#04060d;font-weight:700;font-size:1rem;padding:15px 34px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;transition:transform .18s,box-shadow .18s;font-family:'Space Grotesk'}
 .btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(56,160,255,.35)}
 .btn.sm{padding:10px 22px;font-size:.9rem;border-radius:10px}
@@ -313,6 +329,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 40px;color:var(--muted);f
 
 <nav><div class="nav-in">
   <a class="brand" href="#top"><div class="nova-avatar" style="width:42px;height:42px;border-radius:50%;border:2px solid var(--line-hi);box-shadow:0 0 18px rgba(56,225,255,.35)"></div><b>My<span>Agent</span></b></a>
+  <a class="nav-phone" href="tel:+15303259915">(530) 325-9915</a>
   <div class="nav-links">
     <a href="#services">Services</a><a href="#who">Who it's for</a><a href="#walkthroughs">Walkthroughs</a><a href="questionnaire.html">Questionnaire</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
     <a class="btn sm" href="#contact">Get Started</a>
@@ -461,6 +478,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 40px;color:var(--muted);f
 <!-- CONTACT -->
 <section id="contact" style="padding-top:20px"><div class="wrap">
   <div class="sec-head rv"><h2>Request the <span class="gx">free review</span></h2><p>A free business review. Each helper is $497. We reply within one business day. The form opens in your email app. This website does not store it.</p>
+  <p style="margin-top:16px">Call <a href="tel:+15303259915">(530) 325-9915</a></p>
   <p style="margin-top:16px"><a class="btn ghost" href="questionnaire.html" style="font-size:.95rem;padding:12px 28px">Or fill out the questionnaire →</a></p></div>
   <form class="contact rv" id="contact-form">
     <label for="c-name">Your name</label><input id="c-name" required>
@@ -484,7 +502,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 40px;color:var(--muted);f
 
 <footer><div class="wrap"><div class="foot-grid">
   <div><b class="sg">MyAgent</b> · Nova<br><span style="font-size:.82rem">AI helpers for local businesses in Redding and Shasta County.</span><br><span style="font-size:.82rem">© 2026</span></div>
-  <div><a href="mailto:myagentllc2026@inkboxmail.com">myagentllc2026@inkboxmail.com</a></div>
+  <div><a href="tel:+15303259915">(530) 325-9915</a><br><a href="mailto:myagentllc2026@inkboxmail.com">myagentllc2026@inkboxmail.com</a></div>
 </div><p class="legal"><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="sms-terms.html">SMS terms</a></p><p class="legal">MyAgent is a new company still finishing its operational setup.</p><div id="visit-counter" hidden style="margin-top:14px;font-size:.78rem;color:var(--muted)"><span id="visit-count">0</span> site visits</div></div></footer>
 
 <!-- CHATBOT -->
