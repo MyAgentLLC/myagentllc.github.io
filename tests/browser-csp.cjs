@@ -13,7 +13,7 @@ var CHROME = process.env.CHROME || '/usr/bin/google-chrome';
 var XSS_REPLY = '<script>window.__xss=1</script><img src=x onerror="window.__xss=2">' +
   '<svg onload="window.__xss=3"></svg><a href="javascript:alert(1)">bad</a>' +
   '<a href="https://evil.example/phish">ext</a><b>safe bold</b> ' +
-  '<a href="mailto:myagentllc2026@inkboxmail.com">mail</a> ' +
+  '<a href="mailto:myagentllc2026@gmail.com">mail</a> ' +
   '<a href="https://myagent.company/questionnaire.html">form</a>';
 
 function contentType(file) {
@@ -178,7 +178,7 @@ async function main() {
     check(!xss.flag, 'malicious reply executed: ' + xss.flag);
     check(xss.active === 0, 'malicious reply created active elements');
     check(xss.bold === 1, 'allowed bold was stripped');
-    check(xss.hrefs.indexOf('mailto:myagentllc2026@inkboxmail.com') !== -1, 'mailto link was stripped: ' + xss.hrefs.join(','));
+    check(xss.hrefs.indexOf('mailto:myagentllc2026@gmail.com') !== -1, 'mailto link was stripped: ' + xss.hrefs.join(','));
     check(xss.hrefs.indexOf('https://myagent.company/questionnaire.html') !== -1, 'same-site link was stripped: ' + xss.hrefs.join(','));
     check(xss.hrefs.every(function (h) { return h.indexOf('javascript:') !== 0 && h.indexOf('https://evil.example') !== 0; }), 'disallowed link was kept: ' + xss.hrefs.join(','));
     check(xss.textHasScript, 'script markup was not shown as text');
@@ -212,7 +212,7 @@ async function main() {
     await fb.click('#nova-send');
     await fb.waitForFunction(function () {
       return Array.prototype.some.call(document.querySelectorAll('#nova-msgs .msg.bot'), function (b) {
-        return b.textContent.indexOf('Chat is temporarily unavailable') !== -1 && b.textContent.indexOf('myagentllc2026@inkboxmail.com') !== -1;
+        return b.textContent.indexOf('Chat is temporarily unavailable') !== -1 && b.textContent.indexOf('myagentllc2026@gmail.com') !== -1;
       });
     }, { timeout: 10000 });
     var fallback = await fb.evaluate(function () {
@@ -282,7 +282,7 @@ async function main() {
     });
     check(!contactHp.shown, 'contact honeypot still revealed the email draft');
     check(contactHp.shownAfter, 'empty honeypot blocked a real contact submit');
-    check(contactHp.href.indexOf('mailto:myagentllc2026@inkboxmail.com') === 0, 'contact mailto was not built: ' + contactHp.href);
+    check(contactHp.href.indexOf('mailto:myagentllc2026@gmail.com') === 0, 'contact mailto was not built: ' + contactHp.href);
     check(cspHits(contact.bag).length === 0, 'CSP errors on contact flow:\n' + cspHits(contact.bag).join('\n'));
     await contact.page.close();
   } finally {

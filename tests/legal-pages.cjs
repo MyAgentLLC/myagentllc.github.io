@@ -71,7 +71,7 @@ async function main() {
       var h1 = await page.$eval('h1', function (el) { return el.innerText; });
       check(h1 === spec[1], spec[0] + ' h1 was ' + h1);
       var text = await page.evaluate(function () { return document.body.innerText; });
-      check(/myagentllc2026@inkboxmail\.com/.test(text), spec[0] + ' missing contact email');
+      check(/myagentllc2026@gmail\.com/.test(text), spec[0] + ' missing contact email');
       check(!/never shared/i.test(text), spec[0] + ' still says never shared');
       check(!/\bJoshua\b|\bHorvath\b/i.test(text), spec[0] + ' includes a personal name');
       check(!/\d+\s+\w+\s+(Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Lane|Ln|Boulevard|Blvd)\b/i.test(text), spec[0] + ' looks like a street address');
