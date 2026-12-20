@@ -236,15 +236,27 @@ section{padding:88px 0}
 .card li{padding:7px 0;color:var(--muted);font-size:.97rem}
 .card li::before{content:"✓ ";color:var(--cyan);font-weight:700}
 .card .btn{width:100%;text-align:center}
-/* who it's for band */
-.band{background:linear-gradient(135deg,rgba(47,123,255,.10),rgba(56,225,255,.05));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.band-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
-@media(max-width:900px){.band-grid{grid-template-columns:1fr}}
-.pill{display:inline-block;background:rgba(56,225,255,.1);border:1px solid var(--line-hi);color:var(--cyan);font-weight:600;font-size:.85rem;padding:6px 16px;border-radius:100px;margin:4px 6px 4px 0}
-.who-pills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:18px}
-.who-pills .pill{margin:0;text-align:center;white-space:nowrap}
-@media(max-width:900px) and (min-width:641px){.who-pills{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:420px){.who-pills .pill{font-size:.8rem;padding:6px 10px}}
+/* who it's for */
+.who-points{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:28px}
+.who-point{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 26px}
+.who-point h3{font-size:1.2rem;margin-bottom:10px}
+.who-point p{color:var(--muted);font-size:.97rem}
+.who-cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:28px}
+.who-cat{background:rgba(56,225,255,.08);border:1px solid var(--line-hi);border-radius:16px;padding:18px 14px;text-align:center;color:var(--cyan);font-weight:600;font-size:.95rem;font-family:'Space Grotesk',sans-serif}
+.who-support{background:linear-gradient(135deg,rgba(47,123,255,.10),rgba(56,225,255,.05));border:1px solid var(--line);border-radius:18px;padding:28px 26px;margin-bottom:18px}
+.who-support p{color:var(--muted);font-size:.98rem}
+.who-support p+p{margin-top:12px}
+.who-cta{text-align:center;margin-top:28px}
+@media(max-width:900px){.who-cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.who-points{grid-template-columns:1fr}}
+/* AI and jobs */
+.jobs-copy{max-width:760px;margin:0 auto 32px}
+.jobs-copy p{color:var(--muted);font-size:1.02rem;margin-bottom:16px}
+.jobs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.jobs-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+.jobs-card h3{font-size:1.15rem;margin-bottom:10px}
+.jobs-card p{color:var(--muted);font-size:.96rem}
+@media(max-width:900px){.jobs-grid{grid-template-columns:1fr}}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
 .step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px 28px}
@@ -404,20 +416,69 @@ footer{border-top:1px solid var(--line);padding:52px 0 40px;color:var(--muted);f
 </div></section>
 
 <!-- WHO -->
-<div class="band"><section id="who" style="padding:76px 0"><div class="wrap"><div class="band-grid">
-  <div class="rv" style="text-align:center"><div class="nova-avatar" style="width:120px;height:120px;border-radius:50%;border:2px solid var(--line-hi);box-shadow:0 0 30px rgba(56,225,255,.3);margin:0 auto"></div></div>
-  <div class="rv">
+<section id="who"><div class="wrap">
+  <div class="sec-head rv">
     <span class="kicker"><span class="dot"></span>Who it's for</span>
-    <h2 style="font-size:2rem;margin-bottom:14px">Local businesses in <span class="gx">Redding and Shasta County</span></h2>
-    <p style="color:var(--muted);margin-bottom:18px">Small businesses losing customers due to missed calls, or having to stop working just to answer the phone. Companies that need help without being able to hire.</p>
-    <p style="color:var(--muted);margin-bottom:18px">Helpers stick to scheduling and general questions. They aren't set up to take medical details or other sensitive patient information.</p>
-    <div class="who-pills">
-      <span class="pill">Care Homes</span><span class="pill">Tree Service</span><span class="pill">Private Contractors</span><span class="pill">Hair Salons</span><span class="pill">Restaurants</span><span class="pill">Doctors' Offices</span><span class="pill">Lawyers</span><span class="pill">Small Businesses</span>
+    <h2>For businesses that need help <span class="gx">right now</span></h2>
+    <p>Local businesses in Redding and Shasta County.</p>
+  </div>
+  <div class="who-points">
+    <div class="who-point rv">
+      <h3>Missed calls are costing you work</h3>
+      <p>This is for businesses losing customers because of missed calls, and for owners and staff who have to drop what they're doing just to answer the phone.</p>
     </div>
-    <p style="color:var(--muted);margin-bottom:22px">We can also train your staff—or whoever you choose—to use and manage the build, or you can keep us around for a monthly fee until you no longer need us.</p>
+    <div class="who-point rv">
+      <h3>You need help, and you can't hire yet</h3>
+      <p>It's also for companies that need real help right now, but aren't in a position to hire another full-time person.</p>
+    </div>
+  </div>
+  <div class="who-cats rv">
+    <div class="who-cat">Care Homes</div>
+    <div class="who-cat">Tree Service</div>
+    <div class="who-cat">Private Contractors</div>
+    <div class="who-cat">Hair Salons</div>
+    <div class="who-cat">Restaurants</div>
+    <div class="who-cat">Doctors' Offices</div>
+    <div class="who-cat">Lawyers</div>
+    <div class="who-cat">Small Businesses</div>
+  </div>
+  <div class="who-support rv">
+    <p>We can train your staff—or whoever you choose—to use and manage the build. Or you can keep us around for a monthly fee until you no longer need us.</p>
+    <p>Helpers stick to scheduling and general questions. They are not set up to take sensitive medical or legal details.</p>
+  </div>
+  <div class="who-cta rv">
     <a class="btn" href="questionnaire.html">Request the free review →</a>
   </div>
-</div></div></section></div>
+</div></section>
+
+<!-- AI AND JOBS -->
+<section id="jobs"><div class="wrap">
+  <div class="sec-head rv">
+    <span class="kicker"><span class="dot"></span>AI and jobs</span>
+    <h2>People are worried. <span class="gx">Here's the straight answer.</span></h2>
+    <p>A lot of people are worried about AI taking jobs. That fear is real, and it deserves a plain answer.</p>
+  </div>
+  <div class="jobs-copy rv">
+    <p>This train is already moving, and it isn't stopping. AI is here to stay, whether we like it or not.</p>
+    <p>The best defense against losing jobs to AI is learning how to use it and run it.</p>
+    <p>An AI agent can take on a large amount of repetitive work, and it can do that work faster than doing it all by hand. Someone still has to run it, watch over it, and keep it on track.</p>
+    <p>We don't just hand you a black box. We train your staff—or whoever you pick—on how to manage, supervise, and run the agent properly. Or you can keep us around on a monthly plan until you don't need us anymore.</p>
+  </div>
+  <div class="jobs-grid">
+    <div class="jobs-card rv">
+      <h3>AI is already here</h3>
+      <p>Waiting it out is not a plan. The useful move is learning how to use it and run it.</p>
+    </div>
+    <div class="jobs-card rv">
+      <h3>Someone still has to run it</h3>
+      <p>The agent can take repetitive work off the pile. A person still has to supervise it and keep it on track.</p>
+    </div>
+    <div class="jobs-card rv">
+      <h3>We train your people</h3>
+      <p>Your staff, or whoever you pick, learns how to manage and run the agent. Or we stay on monthly until you don't need us.</p>
+    </div>
+  </div>
+</div></section>
 
 <!-- HOW IT WORKS -->
 <section id="how"><div class="wrap">
