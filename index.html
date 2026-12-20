@@ -7,17 +7,17 @@
 <!-- GitHub Pages cannot set HSTS, X-Content-Type-Options, frame-ancestors, or Permissions-Policy. This is only a fallback. -->
 <script>if(window.top!==window.self){window.top.location=window.self.location;}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MyAgent | AI Helpers for Care Homes &amp; Trades | Redding &amp; Shasta County</title>
-<meta name="description" content="AI helpers for care homes, assisted living, plumbing, HVAC, and electrical in Redding and Shasta County. There is a free business review. Each helper is $497 to set up. The AI receptionist is $147 a month. Missed-call text-back is $97 to set up and $69 a month.">
+<title>MyAgent | AI Helpers for Local Businesses | Redding &amp; Shasta County</title>
+<meta name="description" content="AI helpers for small businesses in Redding and Shasta County, including care homes, tree service, private contractors, hair salons, restaurants, doctors' offices, lawyers, and other local companies. There is a free business review. Each helper is $497 to set up. The AI receptionist is $147 a month. Missed-call text-back is $97 to set up and $69 a month.">
 <link rel="canonical" href="https://myagent.company/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MyAgent">
-<meta property="og:title" content="MyAgent | AI Helpers for Care Homes &amp; Trades | Redding &amp; Shasta County">
-<meta property="og:description" content="AI helpers for care homes, assisted living, plumbing, HVAC, and electrical in Redding and Shasta County. There is a free business review. Each helper is $497 to set up. The AI receptionist is $147 a month. Missed-call text-back is $97 to set up and $69 a month.">
+<meta property="og:title" content="MyAgent | AI Helpers for Local Businesses | Redding &amp; Shasta County">
+<meta property="og:description" content="AI helpers for small businesses in Redding and Shasta County, including care homes, tree service, private contractors, hair salons, restaurants, doctors' offices, lawyers, and other local companies. There is a free business review. Each helper is $497 to set up. The AI receptionist is $147 a month. Missed-call text-back is $97 to set up and $69 a month.">
 <meta property="og:url" content="https://myagent.company/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MyAgent | AI Helpers for Care Homes &amp; Trades | Redding &amp; Shasta County">
-<meta name="twitter:description" content="AI helpers for care homes, assisted living, plumbing, HVAC, and electrical in Redding and Shasta County. There is a free business review. Each helper is $497 to set up. The AI receptionist is $147 a month. Missed-call text-back is $97 to set up and $69 a month.">
+<meta name="twitter:title" content="MyAgent | AI Helpers for Local Businesses | Redding &amp; Shasta County">
+<meta name="twitter:description" content="AI helpers for small businesses in Redding and Shasta County, including care homes, tree service, private contractors, hair salons, restaurants, doctors' offices, lawyers, and other local companies. There is a free business review. Each helper is $497 to set up. The AI receptionist is $147 a month. Missed-call text-back is $97 to set up and $69 a month.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,7 +26,7 @@
   "alternateName": "Nova",
   "url": "https://myagent.company/",
   "email": "myagentllc2026@gmail.com",
-  "description": "AI helpers for care homes, assisted living, plumbing, HVAC, and electrical in Redding and Shasta County. There is a free business review. Each helper is a Build Sprint at $497 per helper. The AI receptionist is $147 a month. Missed-call text-back is $97 to set up and $69 a month.",
+  "description": "AI helpers for small businesses in Redding and Shasta County, including care homes, tree service, private contractors, hair salons, restaurants, doctors' offices, lawyers, and other local companies. There is a free business review. Each helper is a Build Sprint at $497 per helper. The AI receptionist is $147 a month. Missed-call text-back is $97 to set up and $69 a month.",
   "serviceType": ["AI receptionist", "Missed-call text-back", "Website chat"],
   "areaServed": [
     {"@type": "City", "name": "Redding", "containedInPlace": {"@type": "State", "name": "California"}},
@@ -77,7 +77,7 @@
       "name": "Who is this for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Local service businesses in Redding and Shasta County. We start with small care homes, assisted living, and nursing facilities, then plumbing, HVAC, and electrical. Another local business can email us and say what you do."
+        "text": "Local businesses in Redding and Shasta County. That includes care homes, tree service, private contractors, hair salons, restaurants, doctors' offices, lawyers, and other small businesses. Helpers stick to scheduling and general questions. They aren't set up to take medical details or other sensitive patient information."
       }
     },
     {
@@ -241,6 +241,10 @@ section{padding:88px 0}
 .band-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
 @media(max-width:900px){.band-grid{grid-template-columns:1fr}}
 .pill{display:inline-block;background:rgba(56,225,255,.1);border:1px solid var(--line-hi);color:var(--cyan);font-weight:600;font-size:.85rem;padding:6px 16px;border-radius:100px;margin:4px 6px 4px 0}
+.who-pills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.who-pills .pill{margin:0;text-align:center;white-space:nowrap}
+@media(max-width:900px) and (min-width:641px){.who-pills{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:420px){.who-pills .pill{font-size:.8rem;padding:6px 10px}}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
 .step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px 28px}
@@ -405,11 +409,12 @@ footer{border-top:1px solid var(--line);padding:52px 0 40px;color:var(--muted);f
   <div class="rv">
     <span class="kicker"><span class="dot"></span>Who it's for</span>
     <h2 style="font-size:2rem;margin-bottom:14px">Local businesses in <span class="gx">Redding and Shasta County</span></h2>
-    <p style="color:var(--muted);margin-bottom:18px">Local service businesses. We start with small care homes, assisted living, and nursing facilities, and the same kind of help is for the trades: plumbing, HVAC, and electrical. A helper covers repetitive work for the owner and the staff. It does not replace anyone.</p>
-    <p style="color:var(--muted);margin-bottom:18px">Helpers stick to scheduling and general questions. They aren't set up to take residents' medical details.</p>
-    <div style="margin-bottom:22px">
-      <span class="pill">Care homes</span><span class="pill">Assisted living</span><span class="pill">Nursing facilities</span><span class="pill">Plumbing</span><span class="pill">HVAC</span><span class="pill">Electrical</span>
+    <p style="color:var(--muted);margin-bottom:18px">Small businesses losing customers due to missed calls, or having to stop working just to answer the phone. Companies that need help without being able to hire.</p>
+    <p style="color:var(--muted);margin-bottom:18px">Helpers stick to scheduling and general questions. They aren't set up to take medical details or other sensitive patient information.</p>
+    <div class="who-pills">
+      <span class="pill">Care Homes</span><span class="pill">Tree Service</span><span class="pill">Private Contractors</span><span class="pill">Hair Salons</span><span class="pill">Restaurants</span><span class="pill">Doctors' Offices</span><span class="pill">Lawyers</span><span class="pill">Small Businesses</span>
     </div>
+    <p style="color:var(--muted);margin-bottom:22px">We can also train your staff—or whoever you choose—to use and manage the build, or you can keep us around for a monthly fee until you no longer need us.</p>
     <a class="btn" href="questionnaire.html">Request the free review →</a>
   </div>
 </div></div></section></div>
@@ -467,7 +472,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 40px;color:var(--muted);f
     <details><summary>Are calls recorded?</summary><p>If calls are recorded or transcribed, the greeting says so up front.</p></details>
     <details><summary>Does it work after hours?</summary><p>Yes. The receptionist can cover nights and weekends. Text-back, if you choose that instead, can go out after hours too. Nobody has to sit by the phone.</p></details>
     <details><summary>Will this replace my staff?</summary><p>No. A helper takes repetitive busywork off the owner and the people you already have. It does not replace anyone.</p></details>
-    <details><summary>Who is this for?</summary><p>Local service businesses in Redding and Shasta County. We start with small care homes, assisted living, and nursing facilities, then plumbing, HVAC, and electrical. Another local business can email us and say what you do.</p></details>
+    <details><summary>Who is this for?</summary><p>Local businesses in Redding and Shasta County. That includes care homes, tree service, private contractors, hair salons, restaurants, doctors' offices, lawyers, and other small businesses. Helpers stick to scheduling and general questions. They aren't set up to take medical details or other sensitive patient information.</p></details>
     <details><summary>What is the free business review?</summary><p>A free business review. The review looks at the repetitive work, including calls. Each helper is $497. That price is per helper, not for a pack of them.</p></details>
     <details><summary>What does a Build Sprint cost?</summary><p>One helper, one price: $497. <a href="mailto:myagentllc2026@gmail.com?subject=Invoice%20for%20a%20helper" style="color:var(--cyan)">Email us for an invoice</a>. You get one invoice for that one helper before work starts. Another helper is another sprint at the same per-helper price. A bigger workflow that ties several steps or tools together is quoted case by case. Website work is quoted separately.</p></details>
     <details><summary>Is there a monthly cost?</summary><p>You pay once to build a helper, plus a monthly cost to keep it running. The AI receptionist is $147 a month. Missed-call text-back is $97 to set up and $69 a month. Other helpers are quoted, and you see the monthly amount before you pay. After setup, month-to-month teaching is optional: regular sessions so you and your staff learn how the AI works and can run and adjust the helpers yourselves. We can plan for 3 to 6 months, depending on how comfortable you are with computers. The aim is that you do not pay us for help forever.</p></details>
