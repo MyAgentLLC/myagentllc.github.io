@@ -45,3 +45,7 @@ Nova's running log of work on MyAgent. Newest first. Times are Pacific.
 - Get the business phone line and finish the live missed-call text-back demo.
 - Submit `myagent.company` to Google Search Console and set up a Google Business Profile.
 - Send outreach once approved.
+
+## 2026-12-28 pricing change
+
+- Build Sprint is dead and all public pricing is removed from the site. Pricing is discussed on the free business review call. Earlier entries above are historical and superseded.

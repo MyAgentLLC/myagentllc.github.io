@@ -101,7 +101,7 @@ async function main() {
     var terms = await browser.newPage();
     await terms.goto(base + '/terms.html', { waitUntil: 'domcontentloaded' });
     var termsText = await terms.evaluate(function () { return document.body.innerText; });
-    check(/Refund and cancellation terms are set out in each client's written Build Sprint agreement/.test(termsText), 'refund sentence missing');
+    check(/Refund and cancellation terms are set out in each client's written agreement/.test(termsText), 'refund sentence missing');
     check(/not, by itself, permission to text/.test(termsText), 'missed-call consent caveat missing');
     await terms.close();
 
