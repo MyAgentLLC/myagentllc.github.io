@@ -60,3 +60,6 @@ Nova's running log of work on MyAgent. Newest first. Times are Pacific.
 
 ## 2026-12-29 questionnaire buttons
 - All "Request the free review" CTA buttons (5, homepage: hero, free-review card, setup card, who-this-is-for, walkthrough) now read "Fill out the questionnaire →" and link to questionnaire.html. Free-review mentions in copy/FAQ/chatbot unchanged. Questionnaire submissions still mailto myagenttech@myagent.company from the visitor's email app; nothing stored server-side.
+
+## 2026-12-29 chatbot scheduling fix
+- Nova chatbot: scheduling/booking/appointment/calendar questions now answer yes directly (receptionist 24/7, books appointments, notifications/reminders) and route to (530) 325-9915 / questionnaire. Fallback rewritten (duplicated "free business review" removed); "what"/confused replies get the helpful fallback. Canned answers now take precedence over the AI worker when a keyword matches, and the AI-reply guard also rejects quote/complexity/price-depends language. No prices.
