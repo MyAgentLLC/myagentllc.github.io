@@ -53,3 +53,7 @@ Nova's running log of work on MyAgent. Newest first. Times are Pacific.
 ## 2026-12-29 vertical change
 
 - Assisted living and nursing facilities replaced with hair salons and tree service companies as target verticals (Joshua's direction). Lineup: care homes, hair salons, tree service, plumbing, HVAC, electrical.
+
+## 2026-12-29 origin story
+
+- "Who it's for" section body replaced with Joshua's cleaned-up origin story (smaller contractor in the field, tree-service climber-owner, MyAgent receptionist and other builds) at his direction. Vertical chips and free-review CTA kept. No prices.
