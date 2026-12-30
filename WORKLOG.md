@@ -63,3 +63,6 @@ Nova's running log of work on MyAgent. Newest first. Times are Pacific.
 
 ## 2026-12-29 chatbot scheduling fix
 - Nova chatbot: scheduling/booking/appointment/calendar questions now answer yes directly (receptionist 24/7, books appointments, notifications/reminders) and route to (530) 325-9915 / questionnaire. Fallback rewritten (duplicated "free business review" removed); "what"/confused replies get the helpful fallback. Canned answers now take precedence over the AI worker when a keyword matches, and the AI-reply guard also rejects quote/complexity/price-depends language. No prices.
+
+## 2026-12-29 Web3Forms form wiring
+- Questionnaire and homepage contact form now POST to Web3Forms (api.web3forms.com) and deliver to myagentllc2026@gmail.com, replacing the mailto-to-myagenttech@myagent.company visitor-email-app flow. On-page thank-you on success; error state keeps copy/email fallback. Honeypot botcheck added. CSP connect-src + form-action allow api.web3forms.com on both pages. Chatbot email mention unchanged.
