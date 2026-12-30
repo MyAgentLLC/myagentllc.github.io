@@ -49,3 +49,7 @@ Nova's running log of work on MyAgent. Newest first. Times are Pacific.
 ## 2026-12-28 pricing change
 
 - Build Sprint is dead and all public pricing is removed from the site. Pricing is discussed on the free business review call. Earlier entries above are historical and superseded.
+
+## 2026-12-29 vertical change
+
+- Assisted living and nursing facilities replaced with hair salons and tree service companies as target verticals (Joshua's direction). Lineup: care homes, hair salons, tree service, plumbing, HVAC, electrical.
