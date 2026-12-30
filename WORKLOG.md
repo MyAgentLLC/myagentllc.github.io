@@ -57,3 +57,6 @@ Nova's running log of work on MyAgent. Newest first. Times are Pacific.
 ## 2026-12-29 origin story
 
 - "Who it's for" section body replaced with Joshua's cleaned-up origin story (smaller contractor in the field, tree-service climber-owner, MyAgent receptionist and other builds) at his direction. Vertical chips and free-review CTA kept. No prices.
+
+## 2026-12-29 questionnaire buttons
+- All "Request the free review" CTA buttons (5, homepage: hero, free-review card, setup card, who-this-is-for, walkthrough) now read "Fill out the questionnaire →" and link to questionnaire.html. Free-review mentions in copy/FAQ/chatbot unchanged. Questionnaire submissions still mailto myagenttech@myagent.company from the visitor's email app; nothing stored server-side.
